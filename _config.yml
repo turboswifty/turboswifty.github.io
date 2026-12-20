@@ -1,5 +1,4 @@
 title: Hao Ji
-# tagline: Here is personal website of Hanlin Cai. Powered by Jekyll, based on the Minimal Mistakes theme.
 # description: Two roads diverged in woods, I took the one less traveled by.
 #Comment out url when working locally to resolve base urls correctly
 url: https://turboswifty.github.io
@@ -15,9 +14,7 @@ owner:
   twitter: jihaohulu
   github: turboswifty
   linkedin: 昊-嵇-72921b355
-  scholar: https://scholar.google.com/citations?user=8igSoWgAAAAJ
   bilibili: 526999362?spm_id_from=333.1387.0.0
-  researchgate: https://www.researchgate.net/profile/Hanlin-Cai
   zhihu: https://www.zhihu.com/people/shi-dai-mu-feng-ying
   facebook: dokkaebi57
   instagram: dokkaebi57
@@ -25,13 +22,6 @@ owner:
   # tumblr:
   # For Google Authorship https://plus.google.com/authorship
   # google_plus:
-
-# Analytics and webmaster tools stuff goes here
-# https://search.google.com/search-console/ownership
-google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
-
-# https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-# bing_verify: ""
 
 # Links to include in top navigation
 # For external links add external: true
@@ -79,11 +69,7 @@ kramdown:
   #   coderay_css: class
 
 
-# disqus settings:
-disqus:
-  shortname: lancecai
-
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
+exclude: ["backup", "lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
 
 # Latest update in 2025/3/12 by Hao Ji.
