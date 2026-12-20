@@ -2,6 +2,7 @@
 layout: page
 permalink: /blogs/index.html
 title: Blogs
+description: 在我的独立博客阅读最新文章，或在这里查看 Kappa 系数和 AM³Net 的学习笔记。
 ---
 
 # 中文博客
