@@ -1,0 +1,25 @@
+graduation:
+  - file: graduation.jpg
+    alt: Two graduates making a heart with their hands
+    caption: Graduation day at Xidian
+court:
+  - file: jersey.jpg
+    alt: Two people holding up a James No. 23 jersey on a basketball court
+    caption: No. 23 on the court
+  - file: kindle.jpg
+    alt: The Mamba Mentality on a Kindle screen
+    caption: Kobe on the reading list
+museum:
+  - file: museum.jpg
+    alt: Museum volunteers gathered for a briefing
+    caption: Before a shift
+  - file: volunteers.jpg
+    alt: Volunteers in red vests at the public service desk
+    caption: Shaanxi History Museum
+family:
+  - file: mom.jpg
+    alt: My mother smiling
+    caption: 妈妈
+  - file: dad.jpg
+    alt: My father on the escalator
+    caption: 爸爸

@@ -1,0 +1,17 @@
+{% assign photos = site.data.snapshots[include.group] %}
+{% capture album %}
+{% for photo in photos %}
+  {% assign path = '/images/life/' | append: photo.file %}
+  {% assign asset = site.static_files | where: 'path', path | first %}
+  {% if asset %}
+  <div>
+    <a href="{{ path | relative_url }}"><img src="{{ path | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>
+    <span>{{ photo.caption | escape }}</span>
+  </div>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign album = album | strip %}
+{% unless album == empty %}
+<div class="snapshots">{{ album }}</div>
+{% endunless %}

@@ -1,22 +1,31 @@
 ---
 layout: page
+description: Research notes and projects by Hao Ji (嵇昊) on multimodal remote sensing and computer vision.
 ---
 
-# About Me
+# Hao Ji · 嵇昊
 
-<img src="https://turboswifty.github.io/myself4.png" class="floatpic">
+<img src="/myself4.png" class="floatpic" alt="Hao Ji">
 
-Here is **Ji Hao (Huxley, 嵇昊)**.<br>
-<br>
+Hi, I’m **Huxley**, a graduate student at **Xidian University** in Xi’an, advised by [Prof. Changzhe Jiao (焦昶哲)](https://scholar.google.com/citations?user=eul8WdwAAAAJ). I first came to Xidian in 2022 to study artificial intelligence in the Turing Experimental Class.
 
-I am a junior undergraduate student in the School of Artificial at the XIDIAN University, advised by [Prof. Changzhe Jiao](https://scholar.google.com/citations?user=eul8WdwAAAAJ&hl=en&oi=ao). I am now being interested in Multimodal Remote Sensing Classification, which is quite meaningful and interesting in real-life as well as scitifically. I'm intrigued in the fusion of Hyperspectral, LiDAR and SAR data for fine-grained land cover mapping. I aim to develop novel algrothims that leverage spectral-spatial-temporal features to address challenges like class imbalance and edge ambiguity in remote sensing scenes.<br>
-<br>
+My research interests include hyperspectral imaging and multimodal remote sensing. Two patches of vegetation can look nearly identical in a hyperspectral image, yet differ in height. Can LiDAR help distinguish them? What can radar add when the boundary between two land-cover classes is hard to see?
 
-If you are interested in any aspect of me, I am always open to discussions and collaborations. Feel free to reach out to me via 
-[**WeChat**](images/wechat.JPG).<br>
-<br>
+[Email me](mailto:{{ site.owner.email }}) · [WeChat](/images/wechat.JPG) · [CV in Chinese]({{ site.owner.cv }})
 
-**<font color="#990000">I am actively seeking a MS position for 2025 Fall admission. If you have any information, please contact me. Thank you!</font>**
+## Research notes
 
+- [Learning from multiple sensors](/blogs/#am3net) — My reading notes on how AM³Net combines information from different sensors.
+- [What does Kappa measure?](/blogs/kappa的可解释性/) — A worked example of how chance agreement affects a classification score.
 
-<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fdokkaebi57%2Fposts%2Fpfbid092yqzTUVZ1GUozC288qbELiV5GrNoJDMhCxJWrxY7EHXY741ACpxGrCWr9JUFFQYl&show_text=true&width=500" width="500" height="591" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+## Selected projects
+
+I’ve worked on pairing left and right retinal images for disease screening and building a voice companion that can speak in character. My earlier projects explored real-time video analysis in classrooms and vehicles.
+
+[Explore four undergraduate projects](/publications/)
+
+## Beyond research
+
+I play basketball and badminton. Basketball even finds its way onto my Kindle. Off the court, I like brewing pour-over coffee, reading and playing single-player games.
+
+[Life outside the lab](/hobbies/) · [Awards and scholarships](/awards/)
